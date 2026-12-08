@@ -6,6 +6,7 @@ technologies:
   - Thermodynamics
 featured: true
 image: /assets/images/refrigerant-cycle.png
+imagealt: Automobile air conditioning refrigerant cycle
 ---
 
 ## Project Overview
