@@ -7,11 +7,11 @@
 
 
 # Site Settings
-title  Porfolio        : Your Name
-name   Jessica Yang                  : Your Name
+title  Porfolio Project        : Your Name
+name   Jessica Yang            : Your Name
 # One line about you. It appears under your name on the home page, and it is
 # what search engines and messaging apps show when someone shares your link.
-description              : "Mechanical engineering student at Cornell. [I enjoy working on math modeling questions especially those related to sustainability.]"
+description              : "Mechanical engineering student at Cornell. I enjoy working on math modeling questions especially those related to sustainability."
 
 # Theme and Style
 theme: jekyll-theme-minimal
