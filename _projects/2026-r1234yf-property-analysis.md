@@ -5,6 +5,7 @@ description: Thermodynamic Property Analysis
 technologies:
   - Thermodynamics
 featured: true
+image: /assets/images/refrigerant-cycle.png
 ---
 
 ## Project Overview
