@@ -17,7 +17,7 @@ You can view the complete project report below:
 
 [View Project PDF]({{ '/assets/r1234yf-report.pdf' | relative_url }})
 <iframe
-  src="{{ '/assets/pdfs/r1234yf-report.pdf' | relative_url }}"
+  src="{{ '/assets/r1234yf-report.pdf' | relative_url }}"
   width="100%"
   height="800px">
 </iframe>
