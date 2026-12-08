@@ -24,3 +24,7 @@ You can view the complete project report below:
   height="800px">
 </iframe>
 
+<img
+  src="{{ '/assets/images/refrigerant-cycle.png' | relative_url }}"
+  alt="Automobile air conditioning refrigerant cycle"
+  style="width: 100%; height: auto; object-fit: contain;">
