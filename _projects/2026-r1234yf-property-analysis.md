@@ -15,6 +15,11 @@ This project focused on analyzing the thermodynamic properties of R-1234yf using
 
 You can view the complete project report below:
 
-[View Project PDF]({{ '/assets/pdfs/r1234yf-report.pdf' | relative_url }})
+[View Project PDF]({{ '/assets/r1234yf-report.pdf' | relative_url }})
+<iframe
+  src="{{ '/assets/pdfs/r1234yf-report.pdf' | relative_url }}"
+  width="100%"
+  height="800px">
+</iframe>
 
 
